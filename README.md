@@ -1,3 +1,5 @@
+[Text to display](https://github.com/nehalfating03/java-notes-manager)
+
 # 📝 Password-Protected Notes Application (Java)
 
 ## 📌 Project Overview
