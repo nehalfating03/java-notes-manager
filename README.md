@@ -178,9 +178,17 @@ notesapp/
 
 ---
 
-## 👨‍💻 Author
-
-**Suyogya**
+ Nehal Fating: Database Developer (JDBC & MySQL)
+ 
+• Designed and created the MySQL database schema including users and notes 
+tables.  
+• Established database connectivity using JDBC (Java Database Connectivity).  
+• Implemented CRUD operations using PreparedStatement and ResultSet.  
+• Ensured efficient query execution and data retrieval.  
+12 | Page 
+ 
+• Managed foreign key relationships between users and notes.  
+• Created and tested the schema.sql file for easy database setup.
 
 ---
 
